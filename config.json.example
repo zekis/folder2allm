@@ -1,0 +1,7 @@
+{
+  "api_url": "https://your-anythingllm-instance.com",
+  "api_key": "YOUR_API_KEY_HERE",
+  "supported_extensions": [".md", ".pdf", ".docx", ".doc", ".xlsx", ".xls"],
+  "max_file_size_mb": 50,
+  "timeout_seconds": 30
+}
